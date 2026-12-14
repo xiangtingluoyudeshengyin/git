@@ -8,3 +8,6 @@ desktop.ini
 .idea/
 *.swp
 *.swo
+
+# WorkBuddy 工作数据
+.workbuddy/
